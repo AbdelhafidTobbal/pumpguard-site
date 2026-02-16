@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PumpGuard AI : La maintenance prédictive pour pompes</title>
+  <meta name="description" content="PumpGuard AI anticipe les pannes des pompes centrifuges grâce à l’analyse vibratoire + IA. Diagnostic local, alertes et dashboards." />
+  <meta name="theme-color" content="#0b4aa2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="top" id="top">
+    <div class="container top__inner">
+      <a class="brand" href="#top" aria-label="Accueil PumpGuard AI">
+        <span class="brand__mark" aria-hidden="true">🛡️</span>
+        <span class="brand__name">PumpGuard <span class="brand__ai">AI</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#problem">Problème</a>
+        <a href="#solution">Solution</a>
+        <a href="#prototype">Prototype</a>
+        <a href="#tech">Technologie</a>
+        <a href="#versions">Offres</a>
+        <a class="nav__cta" href="#contact">Contact</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mnav" id="mnav" aria-hidden="true">
+      <a href="#problem">Problème</a>
+      <a href="#solution">Solution</a>
+      <a href="#prototype">Prototype</a>
+      <a href="#tech">Technologie</a>
+      <a href="#versions">Offres</a>
+      <a href="#team">Équipe</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO (new disposition: left visual collage, right copy) -->
+    <section class="hero">
+      <div class="container hero__grid hero__grid--rev">
+        <div class="hero__visual">
+          <div class="collage">
+            <button class="shot shot--wide" data-modal="assets/img/pumpguard_illustration.png" data-caption="Vue système : capteurs + ESP32 + supervision">
+              <img src="assets/img/pumpguard_illustration.png" alt="Illustration du système PumpGuard" loading="eager">
+            </button>
+            <button class="shot shot--device" data-modal="assets/img/pumpguard_device.png" data-caption="Boîtier PumpGuard AI (LCD + capteurs)">
+              <img src="assets/img/pumpguard_device.png" alt="Boîtier PumpGuard AI" loading="lazy">
+            </button>
+            <button class="shot shot--hmi" data-modal="assets/img/pumpguard_hmi.png" data-caption="Interface HMI : état, vitesse, pression, température, prédiction">
+              <img src="assets/img/pumpguard_hmi.png" alt="Interface HMI PumpGuard" loading="lazy">
+            </button>
+          </div>
+        </div>
+
+        <div class="hero__copy">
+          <p class="eyebrow">Maintenance prédictive • Analyse vibratoire • IA embarquée</p>
+          <h1>Détectez l’anomalie <span class="grad">avant l’arrêt</span>.</h1>
+          <p class="lede">
+            PumpGuard AI surveille vos pompes centrifuges et anticipe les défauts (roulements, cavitation, désalignement)
+            grâce au traitement du signal et à l’intelligence artificielle. Diagnostic local, alertes rapides, et restitution claire.
+          </p>
+
+          <div class="actions">
+            <a class="btn btn--primary" href="#contact">Demander une démo</a>
+            <a class="btn btn--ghost" href="#prototype">Explorer le prototype</a>
+          </div>
+
+          <div class="kpis" aria-label="Bénéfices clés">
+            <div class="kpi">
+              <div class="kpi__t">Moins d’arrêts</div>
+              <div class="kpi__s">prévention des pannes critiques</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi__t">Plus de visibilité</div>
+              <div class="kpi__s">état + santé + prédiction</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi__t">Déploiement rapide</div>
+              <div class="kpi__s">capteurs + edge + dashboard</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section class="section section--tint" id="problem">
+      <div class="container">
+        <div class="head">
+          <h2>Le vrai coût d’une panne de pompe</h2>
+          <p class="muted">
+            Un arrêt imprévu impacte la production, la sécurité et le planning maintenance.
+            PumpGuard AI vise la détection précoce, pour agir avant la dégradation.
+          </p>
+        </div>
+
+        <div class="cards3">
+          <div class="card">
+            <h3>Arrêts imprévus</h3>
+            <p class="muted">Baisse de disponibilité, retards et pertes de production.</p>
+          </div>
+          <div class="card">
+            <h3>Maintenance réactive</h3>
+            <p class="muted">On répare “après” au lieu d’intervenir “avant”.</p>
+          </div>
+          <div class="card">
+            <h3>Faible visibilité</h3>
+            <p class="muted">Peu d’indicateurs exploitables pour prioriser les actions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOLUTION -->
+    <section class="section" id="solution">
+      <div class="container">
+        <div class="head">
+          <h2>Une solution edge, pensée pour l’atelier.</h2>
+          <p class="muted">
+            Acquisition capteurs → analyse → IA → affichage/alertes. Simple pour l’équipe terrain, utile pour la supervision.
+          </p>
+        </div>
+
+        <div class="split">
+          <div class="card">
+            <h3>Ce que vous obtenez</h3>
+            <ul class="list">
+              <li><span class="dot"></span>Surveillance temps réel + diagnostic instantané</li>
+              <li><span class="dot"></span>Historique des anomalies et tendances</li>
+              <li><span class="dot"></span>Alertes (seuils + classification défauts)</li>
+              <li><span class="dot"></span>Affichage local (LCD/HMI) + dashboard PC/web</li>
+            </ul>
+
+            <div class="card__actions">
+              <button class="btn btn--secondary" data-modal="assets/img/pumpguard_hmi.png" data-caption="HMI : état, vitesse, santé, prédiction">
+                Voir l’HMI
+              </button>
+              <button class="btn btn--secondary" data-modal="assets/img/pumpguard_flow.png" data-caption="Chaîne : capteur → ESP32 → dashboard/LCD">
+                Voir le workflow
+              </button>
+            </div>
+          </div>
+
+          <div class="card card--media">
+            <figure class="media media--full">
+              <img src="assets/img/pumpguard_flow.png" alt="Schéma de fonctionnement PumpGuard" loading="lazy">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROTOTYPE -->
+    <section class="section section--alt" id="prototype">
+      <div class="container">
+        <div class="head">
+          <h2>Prototype & interfaces</h2>
+          <p class="muted">Cliquez pour agrandir. Les visuels sont intégrés sans “slider” lourd, pour rester rapide sur GitHub Pages.</p>
+        </div>
+
+        <div class="gallery gallery--2x2">
+          <button class="gitem" data-modal="assets/img/pumpguard_device.png" data-caption="Boîtier PumpGuard AI (LCD + capteurs)">
+            <img src="assets/img/pumpguard_device.png" alt="Boîtier PumpGuard AI" loading="lazy">
+            <span>Boîtier</span>
+          </button>
+
+          <button class="gitem" data-modal="assets/img/pumpguard_hmi.png" data-caption="Interface HMI PumpGuard">
+            <img src="assets/img/pumpguard_hmi.png" alt="Interface HMI PumpGuard" loading="lazy">
+            <span>HMI</span>
+          </button>
+
+          <button class="gitem" data-modal="assets/img/pumpguard_illustration.png" data-caption="Architecture système">
+            <img src="assets/img/pumpguard_illustration.png" alt="Architecture système PumpGuard" loading="lazy">
+            <span>Architecture</span>
+          </button>
+
+          <button class="gitem" data-modal="assets/img/pumpguard_flow.png" data-caption="Workflow capteur → ESP32 → dashboard/LCD">
+            <img src="assets/img/pumpguard_flow.png" alt="Workflow PumpGuard" loading="lazy">
+            <span>Workflow</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH -->
+    <section class="section" id="tech">
+      <div class="container">
+        <div class="head">
+          <h2>Technologie : du signal à la décision</h2>
+          <p class="muted">Pipeline lisible, conçu pour l’embarqué (edge) et extensible vers le cloud.</p>
+        </div>
+
+        <div class="tech">
+          <div class="card">
+            <h3>Pipeline</h3>
+            <ol class="steps">
+              <li><b>Acquisition</b> : capteurs vibration (+ T° + courant), microcontrôleur (ESP32).</li>
+              <li><b>Prétraitement</b> : filtrage, normalisation, fenêtrage.</li>
+              <li><b>Features</b> : extraction (ex. DWT / énergie par bande).</li>
+              <li><b>IA</b> : DNN / Random Forest / XGBoost pour diagnostic.</li>
+              <li><b>Restitution</b> : HMI/LCD + dashboard, alertes.</li>
+            </ol>
+          </div>
+
+          <div class="card">
+            <h3>Ce qui rend PumpGuard “terrain”</h3>
+            <ul class="ticks">
+              <li>Mode edge : diagnostic sans dépendance réseau</li>
+              <li>Interfaces simples : lecture rapide pour techniciens</li>
+              <li>Évolutif : multi-sites et multi-utilisateurs (cloud à terme)</li>
+              <li>Compatible : intégration progressive sur l’existant</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section class="section section--alt" id="versions">
+      <div class="container">
+        <div class="head">
+          <h2>Offres</h2>
+          <p class="muted">Trois niveaux, selon votre criticité et vos contraintes d’intégration.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="plan">
+            <h3>Essential</h3>
+            <p class="muted">Entrée de gamme</p>
+            <ul>
+              <li>Seuils + alertes basiques</li>
+              <li>Capteurs économiques</li>
+              <li>Historique simplifié</li>
+            </ul>
+            <a class="btn btn--secondary" href="#contact">Pilote Essential</a>
+          </article>
+
+          <article class="plan plan--hot">
+            <div class="tag">Recommandé</div>
+            <h3>Pro</h3>
+            <p class="muted">Sites industriels</p>
+            <ul>
+              <li>Classification défauts (roulements, usure)</li>
+              <li>Vibration + T° + courant</li>
+              <li>Rapports + recommandations</li>
+            </ul>
+            <a class="btn btn--primary" href="#contact">Demander Pro</a>
+          </article>
+
+          <article class="plan">
+            <h3>Industrial AI</h3>
+            <p class="muted">Secteurs critiques</p>
+            <ul>
+              <li>Réseau IoT + edge computing</li>
+              <li>IA hybride (physique + deep)</li>
+              <li>API ERP/CMMS + alertes</li>
+            </ul>
+            <a class="btn btn--secondary" href="#contact">Parler Industrial</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="head">
+          <h2>Équipe</h2>
+          <p class="muted">Remplacez les placeholders par vos photos (mêmes noms de fichiers).</p>
+        </div>
+
+        <div class="team">
+          <article class="person">
+            <img src="assets/img/team1.jpg" alt="Photo Dr. Bengherbia Billel" loading="lazy">
+            <div class="person__meta">
+              <h3>Dr. Bengherbia Billel</h3>
+              <p class="muted">Encadrant principal • Conception & réalisation hardware</p>
+            </div>
+          </article>
+
+          <article class="person">
+            <img src="assets/img/team2.jpg" alt="Photo Mr. Tobbal Abdelhafid" loading="lazy">
+            <div class="person__meta">
+              <h3>Mr. Tobbal Abdelhafid</h3>
+              <p class="muted">Co-encadrant • Signal, WSN, embarqué & ML</p>
+            </div>
+          </article>
+
+          <article class="person">
+            <img src="assets/img/team3.jpg" alt="Photo SAIDI Madani Amine" loading="lazy">
+            <div class="person__meta">
+              <h3>SAIDI Madani Amine</h3>
+              <p class="muted">Équipe projet • Électronique, IA & application</p>
+            </div>
+          </article>
+
+          <article class="person">
+            <img src="assets/img/team4.jpg" alt="Photo LEBOUKH Aboubakr" loading="lazy">
+            <div class="person__meta">
+              <h3>LEBOUKH Aboubakr</h3>
+              <p class="muted">Équipe projet • Électronique, IA & application</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--tint" id="contact">
+      <div class="container">
+        <div class="contact">
+          <div>
+            <h2>On lance un pilote ?</h2>
+            <p class="muted">Démo, test sur site, estimation ROI. Dites-nous le type de pompe, le contexte et vos contraintes.</p>
+
+            <div class="ccards">
+              <div class="ccard">
+                <div class="ccard__k">Email</div>
+                <a class="ccard__v" href="mailto:abdelhafidtobbal@gmail.com">abdelhafidtobbal@gmail.com</a>
+                <div class="ccard__hint muted">À modifier</div>
+              </div>
+              <div class="ccard">
+                <div class="ccard__k">Localisation</div>
+                <div class="ccard__v">Algérie</div>
+                <div class="ccard__hint muted">Déploiement national</div>
+              </div>
+            </div>
+          </div>
+
+          <form class="form" onsubmit="return false" aria-label="Formulaire de contact">
+            <label><span>Nom</span><input type="text" placeholder="Votre nom" autocomplete="name"></label>
+            <label><span>Email</span><input type="email" placeholder="vous@entreprise.com" autocomplete="email"></label>
+            <label><span>Message</span><textarea rows="5" placeholder="Type de pompe, vitesse, contraintes, objectifs…"></textarea></label>
+            <button class="btn btn--primary" id="fakeSend">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="brand brand--footer">
+          <span class="brand__mark" aria-hidden="true">🛡️</span>
+          <span class="brand__name">PumpGuard <span class="brand__ai">AI</span></span>
+        </div>
+        <div class="flinks">
+          <a href="#problem">Problème</a>
+          <a href="#prototype">Prototype</a>
+          <a href="#versions">Offres</a>
+          <a href="#top">Haut</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Aperçu image">
+    <div class="modal__overlay" data-close="1"></div>
+    <div class="modal__content" role="document">
+      <button class="modal__close" data-close="1" aria-label="Fermer">✕</button>
+      <figure class="modal__figure">
+        <img id="modalImg" src="" alt="">
+        <figcaption id="modalCap" class="muted"></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
